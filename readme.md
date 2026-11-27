@@ -61,10 +61,15 @@ public class Main {
 ### 🤔 Preguntas de Análisis
 
 * Carga Perezosa: ¿Cuándo se ejecuta el constructor de RealImage en el código original vs en el código con Proxy?
+Con el codigo normal se ejecutara luego luego incluso sin llamar al metodo, con porxy no se ejecutara luego luego y espera al metodo.
 * Transparencia: ¿El código cliente necesita saber si está trabajando con un Proxy o con el objeto real? ¿Por qué?
+Pues no porque si supiera el como se construyo su codigo y la norma de que no se llamra al instante su imagen, pensara que ello es una desventaja.
 * Rendimiento: ¿Qué ventajas de rendimiento ofrece el patrón Proxy en este escenario?
+las imagenes no se cargan en la memoria directamente, podrian ser muchas imagenes o una carpeta, y justamente poder reutilizar el metodo sin tener que crear mas codigo para cada llamada.
 * Control de Acceso: Además de la carga perezosa, ¿qué otros tipos de control podríamos implementar en el Proxy? (Ej: verificación de permisos, logging, cache)
+Verificacion de permisos, logging, audotoria y el cache, el manejo de ellos, comprobando y registraadno quien esta solicitando que.
 * Principio SOLID: ¿Qué principio SOLID se aplica aquí al permitir que el Proxy y el RealImage implementen la misma interfaz?
+El principio de Sustitucion y quizas el principio de abierto/ cerrado.
 
 ### 🧪 Pruebas a Realizar
 
